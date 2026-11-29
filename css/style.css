@@ -31,3 +31,18 @@ footer {
     padding: 20px;
     color: #555555;
 }
+.topic .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.topic figure {
+  margin: 0;
+  max-width: 14rem;
+}
+
+.topic figure img {
+  width: 100%;
+  margin: 0;
+}
