@@ -1,0 +1,38 @@
+{
+  "pipur-cute": [
+    {
+      "file": "pipur-looking.jpg",
+      "caption": "pipur looking",
+      "alt": "Pipur looking at the camera."
+    },
+    {
+      "file": "pipur-side.jpg",
+      "caption": "pipur side",
+      "alt": "Pipur looking to the side."
+    }
+  ],
+  "pipur-laying": [
+    {
+      "file": "pipur-bed.jpg",
+      "caption": "pipur bed",
+      "alt": "Pipur laying on a bed."
+    },
+    {
+      "file": "pipur-lay.jpg",
+      "caption": "pipur lay",
+      "alt": "Pipur laying down."
+    }
+  ],
+  "pipur-stare": [
+    {
+      "file": "pipur-hw.jpg",
+      "caption": "pipur hw",
+      "alt": "Pipur sitting on homework."
+    },
+    {
+      "file": "pipur-stare.jpg",
+      "caption": "pipur stare",
+      "alt": "Pipur staring at the camera."
+    }
+  ]
+}

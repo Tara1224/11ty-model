@@ -1,7 +1,9 @@
 const esbuild = require("esbuild");
 
 module.exports = function (eleventyConfig) {
-  eleventyConfig.addPassthroughCopy("_src/css");
+  eleventyConfig.addPassthroughCopy({
+    "_src/CSS": "css",
+  });
   eleventyConfig.addPassthroughCopy("_src/img");
 
   eleventyConfig.addPassthroughCopy({
