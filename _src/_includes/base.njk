@@ -16,10 +16,30 @@
     <main>
         {{ content | safe }}
     </main>
+<footer>
+    <strong>Page last updated:</strong>
+    {% if gitLastCommit %}
+      <time class="fmt-date" datetime="{{ gitLastCommit }}">{{ gitLastCommit }}</time>
+    {% else %}
+      <em>not yet committed</em>
+    {% endif %}
+    &middot;
+    <strong>Site last built:</strong>
+    <time class="fmt-date" datetime="{{ build.timestamp }}">{{ build.timestamp }}</time>
 
-    <footer>
-        <p>Created with Eleventy</p>
-    </footer>
-
+    <is-land on:visible>
+      <template data-island>
+        <script type="module">
+          const fmt = new Intl.DateTimeFormat(undefined, {
+            dateStyle: "medium",
+            timeStyle: "short"
+          });
+          document.querySelectorAll("time.fmt-date").forEach((el) => {
+            el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+          });
+        </script>
+      </template>
+    </is-land>
+</footer>
 </body>
 </html>
