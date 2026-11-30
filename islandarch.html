@@ -47,10 +47,28 @@
 </is-land>
 
     </main>
+<footer>
+    <strong>Page last updated:</strong>
+    
+      <time class="fmt-date" datetime="2026-11-10T14:44:06-05:00">2026-11-10T14:44:06-05:00</time>
+    
+    &middot;
+    <strong>Site last built:</strong>
+    <time class="fmt-date" datetime="2026-11-30T00:20:21.756Z">2026-11-30T00:20:21.756Z</time>
 
-    <footer>
-        <p>Created with Eleventy</p>
-    </footer>
-
+    <is-land on:visible>
+      <template data-island>
+        <script type="module">
+          const fmt = new Intl.DateTimeFormat(undefined, {
+            dateStyle: "medium",
+            timeStyle: "short"
+          });
+          document.querySelectorAll("time.fmt-date").forEach((el) => {
+            el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+          });
+        </script>
+      </template>
+    </is-land>
+</footer>
 </body>
 </html>
