@@ -13,3 +13,5 @@ These technologies may improve public safety and assist with police investigatio
 It is important for people to understand both sides of digital surveillance. Technology can be useful, but there should also be limits on how personal information is collected and used.
 
 One helpful resource is the [Atlas of Surveillance](https://atlasofsurveillance.org/). It shows which surveillance technologies law enforcement agencies use across the United States.
+
+Another useful introduction is [What Is Digital Surveillance and Why You Should Care](https://securityxperts.ca/what-is-digital-surveillance-and-why-you-should-care/). It explains what digital surveillance is and why it is important for people to understand it.
