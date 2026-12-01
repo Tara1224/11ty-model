@@ -46,3 +46,33 @@ footer {
   width: 100%;
   margin: 0;
 }
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+    color: inherit;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+.continue-research {
+    margin-top: 40px;
+    padding: 25px;
+    border-top: 2px solid currentColor;
+}
+
+.continue-research h2 {
+    margin-bottom: 10px;
+}
+
+.continue-research a {
+    font-weight: bold;
+}
