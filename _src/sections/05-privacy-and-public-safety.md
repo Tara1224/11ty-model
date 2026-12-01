@@ -17,6 +17,16 @@ Some important questions to consider include:
 
 Surveillance technology should have clear rules about how information is collected, stored, and shared. People should also have ways to understand how these systems are being used.
 
-The [American Civil Liberties Union (ACLU)](https://www.aclu.org/issues/privacy-technology/surveillance-technologies) is worth exploring because it discusses surveillance technologies, civil liberties, and the importance of protecting people's privacy.
+To explore the relationship between surveillance and civil liberties, visit [American Civil Liberties Union (ACLU)](https://www.aclu.org/issues/privacy-technology/surveillance-technologies) The ACLU discusses surveillance technologies, civil liberties, and the importance of protecting people's privacy.
 
-The [Pew Research Center's research on how Americans view data privacy](https://www.pewresearch.org/internet/2023/10/18/how-americans-view-data-privacy/) is worth exploring because it looks at public concerns about how personal information is collected and used.
+
+### Before You Go
+After exploring the different types of surveillance in this guide, think about what responsible surveillance should look like. Technology will continue to develop, but questions about privacy, accountability, and public safety will remain important.
+
+Should there be limits on how much information law enforcement can collect?
+
+Who should oversee the use of surveillance technology?
+
+What rights should people have when their personal information is collected?
+
+Understanding the technology and considering different perspectives is an important first step toward making informed decisions about digital surveillance.

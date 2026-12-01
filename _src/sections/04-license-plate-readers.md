@@ -15,6 +15,6 @@ Automated License Plate Readers (ALPRs) are cameras that photograph vehicle lice
 
 License plate readers can help police find stolen vehicles and investigate crimes, but they also collect information on people who may not be committing crimes.
 
-The [Electronic Frontier Foundation's information about Automated License Plate Readers](https://sls.eff.org/technologies/automated-license-plate-readers-alprs) is worth exploring because it explains how this technology works and why privacy advocates are concerned about its use.
+To better understand how automated license plate readers work, explore the [Electronic Frontier Foundation's information about Automated License Plate Readers](https://sls.eff.org/technologies/automated-license-plate-readers-alprs). This resource explains how the technology collects vehicle information and raises concerns about data storage. 
 
-The [Pew Research Center's research on how Americans view data privacy](https://www.pewresearch.org/internet/2023/10/18/how-americans-view-data-privacy/) is worth reading because it shows how people feel about the collection and use of their personal information.
+Technology is only part of the issue. The publics opinion also plays a role in discussions about privacy. The [Pew Research Center's research on how Americans view data privacy](https://www.pewresearch.org/internet/2023/10/18/how-americans-view-data-privacy/) is worth reading because it explores people's concerns about how their information is collected and used. 
