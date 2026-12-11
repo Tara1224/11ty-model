@@ -30,66 +30,66 @@
     <div class="filters">
       <button @click="active = 'all'" :class="{ on: active === 'all' }" :aria-pressed="active === 'all'">All</button>
       
-      <button @click="active = 'pipur-cute'" :class="{ on: active === 'pipur-cute' }" :aria-pressed="active === 'pipur-cute'">pipur-cute</button>
+      <button @click="active = 'license-plate-readers'" :class="{ on: active === 'license-plate-readers' }" :aria-pressed="active === 'license-plate-readers'">license-plate-readers</button>
       
-      <button @click="active = 'pipur-laying'" :class="{ on: active === 'pipur-laying' }" :aria-pressed="active === 'pipur-laying'">pipur-laying</button>
+      <button @click="active = 'digital-data'" :class="{ on: active === 'digital-data' }" :aria-pressed="active === 'digital-data'">digital-data</button>
       
-      <button @click="active = 'pipur-stare'" :class="{ on: active === 'pipur-stare' }" :aria-pressed="active === 'pipur-stare'">pipur-stare</button>
+      <button @click="active = 'surveillance-cameras'" :class="{ on: active === 'surveillance-cameras' }" :aria-pressed="active === 'surveillance-cameras'">surveillance-cameras</button>
       
     </div>
     <p aria-live="polite">Showing: <span v-text="active"></span></p>
     
-    <section class="topic" v-show="active === 'all' || active === 'pipur-cute'">
-      <h3>pipur-cute</h3>
+    <section class="topic" v-show="active === 'all' || active === 'license-plate-readers'">
+      <h3>license-plate-readers</h3>
       <div class="row">
         
         <figure>
-          <img src="img/pipur-cute/pipur-looking.jpg" alt="Pipur looking at the camera.">
-          <figcaption>pipur looking</figcaption>
+          <img src="img/license-plate-readers/plate-reader.jpg" alt="A license plate reader mounted on a tall pole facing a road.">
+          <figcaption>License Plate Reader</figcaption>
         </figure>
         
         <figure>
-          <img src="img/pipur-cute/pipur-side.jpg" alt="Pipur looking to the side.">
-          <figcaption>pipur side</figcaption>
+          <img src="img/license-plate-readers/plate-reader-2.jpg" alt="A license plate reader with a solar panel in front of a tree.">
+          <figcaption>Solar-Powered License Plate Reader</figcaption>
         </figure>
         
         <figure>
-          <img src="img/pipur-cute/pipur-sun.jpg" alt="Pipur laying in the sun">
-          <figcaption>pipur sun</figcaption>
+          <img src="img/license-plate-readers/plate-reader-3.jpg" alt="A black license plate reader facing a car on a road.">
+          <figcaption>Roadside License Plate Reader</figcaption>
         </figure>
         
       </div>
     </section>
     
-    <section class="topic" v-show="active === 'all' || active === 'pipur-laying'">
-      <h3>pipur-laying</h3>
+    <section class="topic" v-show="active === 'all' || active === 'digital-data'">
+      <h3>digital-data</h3>
       <div class="row">
         
         <figure>
-          <img src="img/pipur-laying/pipur-bed.jpg" alt="Pipur laying on a bed.">
-          <figcaption>pipur bed</figcaption>
+          <img src="img/digital-data/finger-print.jpg" alt="A fingerprint being scanned.">
+          <figcaption>Fingerprint Scanning</figcaption>
         </figure>
         
         <figure>
-          <img src="img/pipur-laying/pipur-lay.jpg" alt="Pipur laying down.">
-          <figcaption>pipur lay</figcaption>
+          <img src="img/digital-data/protect-data.jpg" alt="A computer with a lock symbol on its screen.">
+          <figcaption>Protecting Digital Data</figcaption>
         </figure>
         
       </div>
     </section>
     
-    <section class="topic" v-show="active === 'all' || active === 'pipur-stare'">
-      <h3>pipur-stare</h3>
+    <section class="topic" v-show="active === 'all' || active === 'surveillance-cameras'">
+      <h3>surveillance-cameras</h3>
       <div class="row">
         
         <figure>
-          <img src="img/pipur-stare/pipur-hw.jpg" alt="Pipur sitting on homework.">
-          <figcaption>pipur hw</figcaption>
+          <img src="img/surveillance-cameras/tech-room.jpg" alt="A security camera monitoring room with multiple computers.">
+          <figcaption>Surveillance Monitoring Room</figcaption>
         </figure>
         
         <figure>
-          <img src="img/pipur-stare/pipur-stare.jpg" alt="Pipur staring at the camera.">
-          <figcaption>pipur stare</figcaption>
+          <img src="img/surveillance-cameras/round-camera.jpg" alt="A round security camera mounted on a white ceiling.">
+          <figcaption>Ceiling Security Camera</figcaption>
         </figure>
         
       </div>
@@ -112,7 +112,7 @@
     
     &middot;
     <strong>Site last built:</strong>
-    <time class="fmt-date" datetime="2026-12-01T19:47:45.693Z">2026-12-01T19:47:45.693Z</time>
+    <time class="fmt-date" datetime="2026-12-11T17:58:06.175Z">2026-12-11T17:58:06.175Z</time>
 
     <is-land on:visible>
       <template data-island>
@@ -127,6 +127,12 @@
         </script>
       </template>
     </is-land>
+      <p class="license">
+        © 2026 Tara McGee |
+        <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+            CC BY-NC-SA 4.0
+        </a>
+    </p>
 </footer>
 </body>
 </html>
