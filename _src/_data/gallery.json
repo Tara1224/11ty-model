@@ -1,43 +1,52 @@
+
+
 {
-  "pipur-cute": [
+  "license-plate-readers": [
     {
-      "file": "pipur-looking.jpg",
-      "caption": "pipur looking",
-      "alt": "Pipur looking at the camera."
+      "file": "plate-reader.jpg",
+      "caption": "License Plate Reader",
+      "alt": "A license plate reader mounted on a tall pole facing a road.",
+      "credit": "Image: Adobe Stock"
     },
     {
-      "file": "pipur-side.jpg",
-      "caption": "pipur side",
-      "alt": "Pipur looking to the side."
+      "file": "plate-reader-2.jpg",
+      "caption": "Solar-Powered License Plate Reader",
+      "alt": "A license plate reader with a solar panel in front of a tree.",
+      "credit": "Image: Adobe Stock"
     },
     {
-      "file": "pipur-sun.jpg",
-      "caption": "pipur sun",
-      "alt": "Pipur laying in the sun"
+      "file": "plate-reader-3.jpg",
+      "caption": "Roadside License Plate Reader",
+      "alt": "A black license plate reader facing a car on a road.",
+      "credit": "Image: Adobe Stock"
     }
   ],
-  "pipur-laying": [
+  "digital-data": [
     {
-      "file": "pipur-bed.jpg",
-      "caption": "pipur bed",
-      "alt": "Pipur laying on a bed."
+      "file": "finger-print.jpg",
+      "caption": "Fingerprint Scanning",
+      "alt": "A fingerprint being scanned.",
+      "credit": "Image: Adobe Stock"
     },
     {
-      "file": "pipur-lay.jpg",
-      "caption": "pipur lay",
-      "alt": "Pipur laying down."
+      "file": "protect-data.jpg",
+      "caption": "Protecting Digital Data",
+      "alt": "A computer with a lock symbol on its screen.",
+      "credit": "Image: Adobe Stock"
     }
   ],
-  "pipur-stare": [
+  "surveillance-cameras": [
     {
-      "file": "pipur-hw.jpg",
-      "caption": "pipur hw",
-      "alt": "Pipur sitting on homework."
+      "file": "tech-room.jpg",
+      "caption": "Surveillance Monitoring Room",
+      "alt": "A security camera monitoring room with multiple computers.",
+      "credit": "Image: Adobe Stock"
     },
     {
-      "file": "pipur-stare.jpg",
-      "caption": "pipur stare",
-      "alt": "Pipur staring at the camera."
+      "file": "round-camera.jpg",
+      "caption": "Ceiling Security Camera",
+      "alt": "A round security camera mounted on a white ceiling.",
+      "credit": "Image: Adobe Stock"
     }
   ]
 }

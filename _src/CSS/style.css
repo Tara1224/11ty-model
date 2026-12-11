@@ -76,3 +76,56 @@ nav a:hover {
 .continue-research a {
     font-weight: bold;
 }
+.guide-image {
+    margin: 1.5rem 0 2rem;
+}
+
+.guide-image {
+    margin: 1.5rem 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.guide-image img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
+
+.guide-image figcaption {
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 8px;
+}
+main img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    box-sizing: border-box;
+}
+
+main figure {
+    max-width: 100%;
+    margin: 20px 0;
+    box-sizing: border-box;
+}
+
+main figure img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+.topic figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.topic figcaption small {
+    font-size: 0.8rem;
+    color: #666;
+}

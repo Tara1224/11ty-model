@@ -1,9 +1,9 @@
 ---
 title: Why this issue matters
 order: 1
-image: img/surveillance-camera.jpg
-image_alt: A security camera mounted on a building overlooking a public area.
-image_credit: "Photo: Wikimedia Commons"
+image: img/camera.jpg
+image_alt: A security camera mounted on a white wall.
+image_credit: "https://en.wikipedia.org/wiki/Wireless_security_camera"
 ---
 
 Digital surveillance is rapidly becoming a bigger part of everyday life. Things like security cameras, facial recognition, and license plate readers make it possible for law enforcement to collect information about people.

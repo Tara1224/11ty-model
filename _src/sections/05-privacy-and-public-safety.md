@@ -1,9 +1,13 @@
 ---
 title: Privacy, Law Enforcement, and Public Safety
 order: 5
+image: img/digital-information.jpg
+image_alt: A man on a laptop with imagery of data above it.
+image_credit: "Image source: Vecteezy"
 ---
 
 Digital surveillance creates a balance between public safety and personal privacy. Law enforcement agencies use surveillance technology to help investigate crimes. However, collecting and storing large amounts of data can be dangerous for the individuals. 
+
 
 ### Finding a Balance
 
