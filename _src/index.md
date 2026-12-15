@@ -15,19 +15,14 @@ This portfolio showcases projects I worked on throughout the semester. I explore
 
 For this project, I created an educational guide exploring digital surveillance and how it affects privacy, law enforcement, and public safety. It covers topics such as surveillance cameras, automated license plate readers, and digital privacy.
 
-[Explore the Digital Surveillance Guide](guide.html)
-
 ### Interactive Island Architecture
 
 I experimented with interactive web technologies to create an interactive 3D experience using Three.js and Eleventy.
-
-[Explore Island Architecture](islandarch.html)
 
 ### Interactive Image Gallery
 
 I created an image gallery with categories and interactive filters using Eleventy and Petite Vue.
 
-[Explore the Gallery](gallery-auto.html)
 
 ## Technologies I Explored
 
