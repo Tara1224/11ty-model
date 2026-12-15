@@ -129,3 +129,49 @@ main figure img {
     font-size: 0.8rem;
     color: #666;
 }
+.github-link {
+    text-align: center;
+    margin: 30px auto 20px;
+}
+
+.github-link img {
+    width: 35px;
+    height: auto;
+    transition: transform 0.2s ease;
+}
+
+.github-link img:hover {
+    transform: scale(1.15);
+}
+
+.github-link p {
+    font-size: 0.85rem;
+    margin-top: 8px;
+    color: #6b5b4b;
+}
+
+.github-link a {
+    display: inline-block;
+}
+.ai-disclosure {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 15px 20px;
+    background: #F4F0E8;
+    border: 1px solid #D8C8B8;
+    border-radius: 8px;
+    color: #352D26;
+}
+
+.ai-disclosure summary {
+    cursor: pointer;
+    color: #A94F2D;
+    font-weight: bold;
+    text-align: center;
+}
+
+.ai-disclosure p {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin-top: 15px;
+}
